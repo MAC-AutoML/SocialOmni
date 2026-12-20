@@ -9,3 +9,12 @@ Recorded evaluation releases, configurations and source materials:
 - [Paper and source manifest](../../../docs/papers/README.md): publication files and integrity checks.
 
 Each release records its model identifiers, prompts, scores and evaluation settings.
+
+## Judge history and rescoring
+
+- [December 20 snapshot](leaderboard-20261220.json) preserves the 34-model leaderboard before the DuplexOmni format fallback. Its missing quality scores are intentional.
+- [December 21 scoring notes](../native-av-20261220/#duplex) identify the two constrained votes and their effect on the metrics.
+
+Keep each candidate release immutable. Identify it by model revision, generation settings, item IDs and file hash. Store the original How responses (including empty answers) and When decisions once. Preserve the matching evaluation contexts, references and rubric version. Review outputs for sensitive content before publication.
+
+For a new panel, use the [rescoring runner](../../hosted-omni/README.md) with the same inputs and a separate output directory. Keep previous judge IDs, scores and fallback settings. Add a dated set of QGold, QEns and QEns_joint columns for the new panel, joining only on the same candidate release. Leave missing scores blank. A different generation run belongs in a separate row.

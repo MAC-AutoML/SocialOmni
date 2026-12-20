@@ -68,13 +68,13 @@ How 通过 QGold 和 QEns 衡量回答质量；Cov+ 和 QEns_joint 衡量开口�
 | Gemini 3.5 Flash-Lite | 78.45 | 38.50 | 74.61 | 65.28 | 4.69 | 3.06 |
 | MiniCPM-o 4.5 | 72.80 | 38.00 | 57.81 | 47.92 | 6.25 | 2.99 |
 | Baichuan-Omni-1.5 | 8.40 | 16.00 | 44.27 | 40.63 | 6.25 | 2.54 |
+| DuplexOmni | 1.50 | 6.50 | 10.48 | 30.95 | 5.47 | 1.69 |
 | Gander | 79.95 | 36.50 | 68.82 | 91.67 | 1.56 | 1.43 |
 | Gemma 4 E2B IT | 11.60 | 37.00 | 18.88 | 36.11 | 2.34 | 0.85 |
 | Sage-Interaction | 80.60 | 36.00 | 64.84 | 75.00 | 0.78 | 0.59 |
 | Gemma 4 12B IT | 4.85 | 36.00 | 52.67 | — | 0.00 | 0.00 |
-| DuplexOmni | 1.50 | 6.50 | — | — | 5.47 | — |
 
-[12 月评测说明](../evaluation/results/native-av-20261220/)。DuplexOmni、Gemma 4 12B IT 和 Gemma 4 E2B IT 分别有 1,962、1,862 和 1,569 条 Who 回答未通过官方格式解析，均计为错误。这些模型的准确率受输出格式影响较大。 DuplexOmni 仍缺 2 个有效 Gemini 评分，回答质量和联合得分暂不公布。
+[12 月评测说明](../evaluation/results/native-av-20261220/)。DuplexOmni、Gemma 4 12B IT 和 Gemma 4 E2B IT 分别有 1,962、1,862 和 1,569 条 Who 回答未通过官方格式解析，均计为错误。这些模型的准确率受输出格式影响较大。DuplexOmni 的 162 个评分中有 2 个使用了 Gemini 限定输出格式。
 
 在 128 条应发言的样本中，[Gander 和 Sage-Interaction](../evaluation/results/local-native-av-20261220/) 分别只命中 2 条和 1 条，QEns 仅基于这些样本计算。Gander 有 87 条 Who 回答无法解析，均计为错误。
 

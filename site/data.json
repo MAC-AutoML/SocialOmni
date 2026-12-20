@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "links": {
     "paper": "https://arxiv.org/abs/2603.16859v3",
     "code": "https://github.com/MAC-AutoML/SocialOmni",
@@ -890,15 +890,15 @@
     {
       "id": "native-duplex",
       "model": "DuplexOmni",
-      "variant": "Native AV",
-      "status": "partial",
+      "variant": "Native AV · Gemini format fallback (2/162)",
+      "status": "published",
       "metrics": {
         "who": 1.5,
         "when": 6.5,
-        "qgold": null,
-        "qens": null,
+        "qgold": 10.481770833333332,
+        "qens": 30.952380952380953,
         "cov_plus": 5.46875,
-        "qens_joint": null
+        "qens_joint": 1.6927083333333333
       },
       "classification": {
         "who_macro_f1": 3.156480042887564,
@@ -923,11 +923,23 @@
         "who_items": 2000,
         "when_items": 200,
         "how_items": 128,
-        "judge_scores": 160,
+        "judge_scores": 162,
         "who_parse_failures": 1962,
         "when_parse_failures": 185,
         "empty_responses": 74,
-        "covered_positive": 7
+        "covered_positive": 7,
+        "format_fallback": {
+          "judge": "gemini-3.8-flash",
+          "format": "json_schema",
+          "items": [
+            "video_0048",
+            "video_0053"
+          ],
+          "scores": [
+            100,
+            100
+          ]
+        }
       }
     },
     {

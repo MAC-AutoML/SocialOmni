@@ -2,7 +2,7 @@
 
 All nine checkpoints used the [SocialOmni protocol](../../hosted-omni/README.md) with both audio and video cut at the query time. Each run includes 2,000 Who decisions, 200 When decisions and 128 forced How responses. We used temperature 0.3, top-p 1 and a maximum of 8,192 generated tokens.
 
-The standard judges were Gemini 3.8 Flash, Qwen3.8-Omni-Flash and GPT-5.6-Sol. Empty responses contribute zero without judge calls. Each nonempty response requires all three valid scores. QEns is undefined when coverage is zero. DuplexOmni is missing 2 valid Gemini scores. Its response quality and joint score remain pending.
+The standard judges were Gemini 3.8 Flash, Qwen3.8-Omni-Flash and GPT-5.6-Sol. Empty responses contribute zero without judge calls. Each nonempty response requires all three valid scores. QEns is undefined when coverage is zero. DuplexOmni used a constrained Gemini output format for 2 of 162 scores.
 
 ## Output checks
 
@@ -10,7 +10,7 @@ Invalid classification answers count as incorrect. The counts below include empt
 
 | Model | Who invalid | When invalid | How empty | Valid votes | Covered / 128 | Who macro-F1 | When macro-F1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DuplexOmni | 1962 | 185 | 74 | 160 | 7 | 3.16 | 9.09 |
+| DuplexOmni | 1962 | 185 | 74 | 162 | 7 | 3.16 | 9.09 |
 | WeMM-Video-2B | 0 | 0 | 0 | 384 | 107 | 82.53 | 68.09 |
 | WeMM-Video-4B | 1 | 0 | 0 | 384 | 10 | 88.98 | 31.36 |
 | WeMM-Video-9B | 0 | 0 | 0 | 384 | 57 | 90.13 | 54.98 |
@@ -26,13 +26,13 @@ Gemma 4 received consecutive audio segments of up to 30 seconds in the same turn
 
 ### duplex
 
-DuplexOmni produced 54 nonempty How responses, requiring 162 judge scores. We obtained 160 valid scores. Two highly repetitive responses contained 12,283 and 32,740 characters but only 4 and 7 distinct characters, respectively. For both responses, Gemini 3.8 Flash repeatedly returned text outside the permitted score set (0, 25, 50, 75, 100). We kept the full responses and left QGold, QEns and QEns_joint unreported under the three-judge rule.
+DuplexOmni produced 54 nonempty How responses, requiring 162 judge scores. Two highly repetitive responses contained 12,283 and 32,740 characters but only 4 and 7 distinct characters, respectively. For both responses, Gemini 3.8 Flash repeatedly returned text outside the permitted score set (0, 25, 50, 75, 100). On December 21, we kept the original responses, rubric and judge model and constrained Gemini to return a JSON score from the same five values for these two items only. Gemini gave both items (video_0048 and video_0053) 100, while each other judge gave both 0. These two votes affect QGold only. Neither item was predicted YES, so neither enters QEns or QEns_joint. The other 160 scores are unchanged. [Original snapshot](../archive/leaderboard-20261220.json)
 
 [MuyeHuang/DuplexOmni](https://huggingface.co/MuyeHuang/DuplexOmni) · Revision `b8a5ff6395ae51460d0402424fbd3359614a901a`
 
 | Model | Who | When | QGold | QEns | Cov+ | QEns_joint |
 |---|---:|---:|---:|---:|---:|---:|
-| DuplexOmni | 1.50 | 6.50 | — | — | 5.47 | — |
+| DuplexOmni | 1.50 | 6.50 | 10.48 | 30.95 | 5.47 | 1.69 |
 
 ### wemm2
 
