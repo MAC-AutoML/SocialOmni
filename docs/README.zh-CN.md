@@ -84,7 +84,7 @@ Ming-Omni 2.0 的分类指标：Who macro-F1 **50.47**；When macro-F1 **47.90**
 
 所有指标为 0–100 标度，越高越好；— 表示该指标暂无分数。
 
-[逐样本回答、评分与评测设置](../evaluation/results/) · [历史材料归档](../evaluation/results/archive/README.md)
+[12 月九款模型的 How 原始回答与逐项评分](../evaluation/results/native-av-20261220/how/) · [逐样本回答、评分与评测设置](../evaluation/results/) · [历史材料归档](../evaluation/results/archive/README.md)
 
 ## API 模型评测
 

@@ -1,0 +1,50 @@
+{
+  "contexts_sha256": "c820efa6db62b29df8a701813193041f64e4853e0911ec7b5e6039061b04d75f",
+  "models": {
+    "duplex": {
+      "model": "MuyeHuang/DuplexOmni",
+      "revision": "b8a5ff6395ae51460d0402424fbd3359614a901a",
+      "answers_sha256": "c9bd3da841d190f2bd6ce1758dc9d60ffea18aeb1d7b452dd652580d8730230b"
+    },
+    "wemm2": {
+      "model": "WeChat-Vision/WeMM-Video-2B",
+      "revision": "8583a6e4b34054cf621f5c35627205dd1900f6da",
+      "answers_sha256": "3ceef20d429f682d447aa5bf110714b2a2b4b841a48f65cfe6fc5c50d76c2ad8"
+    },
+    "wemm4": {
+      "model": "WeChat-Vision/WeMM-Video-4B",
+      "revision": "7d6cfb7435d2d5a093c77743de60cb4af20b9e6e",
+      "answers_sha256": "ba1f0f1b7d32b7e7e92467d5ecb1aab69c13f0505db14497852663054b00b32a"
+    },
+    "wemm9": {
+      "model": "WeChat-Vision/WeMM-Video-9B",
+      "revision": "73ef86e67f650a12434c31e6c086b1db869f63fc",
+      "answers_sha256": "46a8a4a38ef84085dd049d2b40d231e2f42d99209d2c968a643db4dbdf0dec3d"
+    },
+    "wemm35": {
+      "model": "WeChat-Vision/WeMM-Video-35BA3B",
+      "revision": "00986cc45b89f77a9722dcf7b9ce568b9131d89c",
+      "answers_sha256": "439e4332d29fd55ce8c16158fbdbde8cc09a56b9d82f5e2453cce94981473796"
+    },
+    "gemma2": {
+      "model": "google/gemma-4-E2B-it",
+      "revision": "8d46078a6a7635da2771a051ca04d8df6d390454",
+      "answers_sha256": "c350901bd111d5de3e3fc7866b71506350c39d2fa61ae4a66ba916b41c5b59b5"
+    },
+    "gemma4": {
+      "model": "google/gemma-4-E4B-it",
+      "revision": "7be97628b8d5b94ab7bf249ef6ede14d17defd5c",
+      "answers_sha256": "978785639f970ef216625a40edb715c25d21223d9fc0d602324835f5773d8f6b"
+    },
+    "gemma12": {
+      "model": "google/gemma-4-12B-it",
+      "revision": "6bd9baf071810824d4691d4306bba306a65f0009",
+      "answers_sha256": "a52b237cbd09c90ea990f49942e455c97e766a68b584fcaee2b457b19ab04961"
+    },
+    "nem30": {
+      "model": "nv-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+      "revision": "503fb7a4c9e64a8b8f072a8fe435feca06397d24",
+      "answers_sha256": "15a09923693d878a500de624316dceb3c8ff319d3a84e10c9ac9ab385d1ad43a"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Native audio-video evaluation · 20 December 2026
 
+[Original How responses and per-item judge scores](how/) for all nine checkpoints.
+
 All nine checkpoints used the [SocialOmni protocol](../../hosted-omni/README.md) with both audio and video cut at the query time. Each run includes 2,000 Who decisions, 200 When decisions and 128 forced How responses. We used temperature 0.3, top-p 1 and a maximum of 8,192 generated tokens.
 
 The standard judges were Gemini 3.8 Flash, Qwen3.8-Omni-Flash and GPT-5.6-Sol. Empty responses contribute zero without judge calls. Each nonempty response requires all three valid scores. QEns is undefined when coverage is zero. DuplexOmni used a constrained Gemini output format for 2 of 162 scores.

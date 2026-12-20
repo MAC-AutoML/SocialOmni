@@ -88,7 +88,7 @@ Ming-Omni 2.0 classification metrics: Who macro-F1 **50.47**; When macro-F1 **47
 
 All scores use a 0–100 scale; higher is better. — indicates an unavailable score.
 
-[Per-item responses, scores and evaluation settings](evaluation/results/) · [Historical materials](evaluation/results/archive/README.md)
+[December How answers and judge scores](evaluation/results/native-av-20261220/how/) · [Per-item responses, scores and evaluation settings](evaluation/results/) · [Historical materials](evaluation/results/archive/README.md)
 
 ## Hosted-model evaluation
 
