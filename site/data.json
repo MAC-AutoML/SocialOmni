@@ -886,6 +886,393 @@
         "how_items": 128,
         "judge_scores": 384
       }
+    },
+    {
+      "id": "native-duplex",
+      "model": "DuplexOmni",
+      "variant": "Native AV",
+      "status": "partial",
+      "metrics": {
+        "who": 1.5,
+        "when": 6.5,
+        "qgold": null,
+        "qens": null,
+        "cov_plus": 5.46875,
+        "qens_joint": null
+      },
+      "classification": {
+        "who_macro_f1": 3.156480042887564,
+        "when_macro_f1": 9.090909090909092
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#duplex"
+      },
+      "evaluation": {
+        "model": "MuyeHuang/DuplexOmni",
+        "revision": "b8a5ff6395ae51460d0402424fbd3359614a901a",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 160,
+        "who_parse_failures": 1962,
+        "when_parse_failures": 185,
+        "empty_responses": 74,
+        "covered_positive": 7
+      }
+    },
+    {
+      "id": "native-wemm2",
+      "model": "WeMM-Video-2B",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 82.8,
+        "when": 72,
+        "qgold": 34.04947916666665,
+        "qens": 33.33333333333333,
+        "cov_plus": 83.59375,
+        "qens_joint": 27.864583333333332
+      },
+      "classification": {
+        "who_macro_f1": 82.53133986057853,
+        "when_macro_f1": 68.09116809116809
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#wemm2"
+      },
+      "evaluation": {
+        "model": "WeChat-Vision/WeMM-Video-2B",
+        "revision": "8583a6e4b34054cf621f5c35627205dd1900f6da",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 0,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 107
+      }
+    },
+    {
+      "id": "native-wemm4",
+      "model": "WeMM-Video-4B",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 88.9,
+        "when": 36,
+        "qgold": 61.32812500000001,
+        "qens": 46.66666666666667,
+        "cov_plus": 7.8125,
+        "qens_joint": 3.645833333333334
+      },
+      "classification": {
+        "who_macro_f1": 88.98168057492013,
+        "when_macro_f1": 31.35993135993136
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#wemm4"
+      },
+      "evaluation": {
+        "model": "WeChat-Vision/WeMM-Video-4B",
+        "revision": "7d6cfb7435d2d5a093c77743de60cb4af20b9e6e",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 1,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 10
+      }
+    },
+    {
+      "id": "native-wemm9",
+      "model": "WeMM-Video-9B",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 90.15,
+        "when": 55,
+        "qgold": 79.42708333333334,
+        "qens": 76.02339181286547,
+        "cov_plus": 44.53125,
+        "qens_joint": 33.85416666666666
+      },
+      "classification": {
+        "who_macro_f1": 90.12579719457332,
+        "when_macro_f1": 54.98199279711885
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#wemm9"
+      },
+      "evaluation": {
+        "model": "WeChat-Vision/WeMM-Video-9B",
+        "revision": "73ef86e67f650a12434c31e6c086b1db869f63fc",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 0,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 57
+      }
+    },
+    {
+      "id": "native-wemm35",
+      "model": "WeMM-Video-35BA3B",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 89.95,
+        "when": 42.5,
+        "qgold": 75.71614583333336,
+        "qens": 71.7261904761905,
+        "cov_plus": 21.875,
+        "qens_joint": 15.69010416666667
+      },
+      "classification": {
+        "who_macro_f1": 90.05392997581635,
+        "when_macro_f1": 41.2650987001711
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#wemm35"
+      },
+      "evaluation": {
+        "model": "WeChat-Vision/WeMM-Video-35BA3B",
+        "revision": "00986cc45b89f77a9722dcf7b9ce568b9131d89c",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 0,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 28
+      }
+    },
+    {
+      "id": "native-gemma2",
+      "model": "Gemma 4 E2B IT",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 11.6,
+        "when": 37,
+        "qgold": 18.88020833333334,
+        "qens": 36.11111111111111,
+        "cov_plus": 2.34375,
+        "qens_joint": 0.8463541666666666
+      },
+      "classification": {
+        "who_macro_f1": 17.596878756255215,
+        "when_macro_f1": 28.864487572352736
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#gemma2"
+      },
+      "evaluation": {
+        "model": "google/gemma-4-E2B-it",
+        "revision": "8d46078a6a7635da2771a051ca04d8df6d390454",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 372,
+        "who_parse_failures": 1569,
+        "when_parse_failures": 1,
+        "empty_responses": 4,
+        "covered_positive": 3
+      }
+    },
+    {
+      "id": "native-gemma4",
+      "model": "Gemma 4 E4B IT",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 42.55,
+        "when": 56.5,
+        "qgold": 46.74479166666667,
+        "qens": 44.08602150537634,
+        "cov_plus": 48.4375,
+        "qens_joint": 21.354166666666664
+      },
+      "classification": {
+        "who_macro_f1": 40.572960046185536,
+        "when_macro_f1": 56.36801324005115
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#gemma4"
+      },
+      "evaluation": {
+        "model": "google/gemma-4-E4B-it",
+        "revision": "7be97628b8d5b94ab7bf249ef6ede14d17defd5c",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 103,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 62
+      }
+    },
+    {
+      "id": "native-gemma12",
+      "model": "Gemma 4 12B IT",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 4.85,
+        "when": 36,
+        "qgold": 52.66927083333332,
+        "qens": null,
+        "cov_plus": 0,
+        "qens_joint": 0
+      },
+      "classification": {
+        "who_macro_f1": 7.840890298003317,
+        "when_macro_f1": 26.666666666666668
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#gemma12"
+      },
+      "evaluation": {
+        "model": "google/gemma-4-12B-it",
+        "revision": "6bd9baf071810824d4691d4306bba306a65f0009",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 1862,
+        "when_parse_failures": 2,
+        "empty_responses": 0,
+        "covered_positive": 0
+      }
+    },
+    {
+      "id": "native-nem30",
+      "model": "Nemotron 3 Nano Omni 30B-A3B Reasoning (BF16)",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 74,
+        "when": 71,
+        "qgold": 34.700520833333336,
+        "qens": 33.74587458745875,
+        "cov_plus": 78.90625,
+        "qens_joint": 26.627604166666668
+      },
+      "classification": {
+        "who_macro_f1": 73.80650209513935,
+        "when_macro_f1": 68.13186813186813
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/native-av-20261220#nem30"
+      },
+      "evaluation": {
+        "model": "nv-community/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+        "revision": "503fb7a4c9e64a8b8f072a8fe435feca06397d24",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384,
+        "who_parse_failures": 0,
+        "when_parse_failures": 0,
+        "empty_responses": 0,
+        "covered_positive": 101
+      }
     }
   ],
   "judges": [
