@@ -66,6 +66,10 @@ The [bilingual leaderboard](https://mac-automl.github.io/SocialOmni/) lists all 
 | Gemini 3.5 Flash-Lite | 78.45 | 38.50 | 74.61 | 65.28 | 4.69 | 3.06 |
 | MiniCPM-o 4.5 | 72.80 | 38.00 | 57.81 | 47.92 | 6.25 | 2.99 |
 | Baichuan-Omni-1.5 | 8.40 | 16.00 | 44.27 | 40.63 | 6.25 | 2.54 |
+| Gander | 79.95 | 36.50 | 68.82 | 91.67 | 1.56 | 1.43 |
+| Sage-Interaction | 80.60 | 36.00 | 64.84 | 75.00 | 0.78 | 0.59 |
+
+[Gander and Sage-Interaction](evaluation/results/local-native-av-20261220/) correctly predicted entry on 2 and 1 of the 128 gold-positive items, respectively. Their QEns scores cover only those items. Gander’s 87 unparseable Who answers count as incorrect.
 
 Classification metrics for MiniCPM-o 4.5: Who macro-F1 **72.52**; When macro-F1 **31.87**.
 

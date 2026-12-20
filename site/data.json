@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-27",
+  "updated_at": "2026-12-20",
   "links": {
     "paper": "https://arxiv.org/abs/2603.16859v3",
     "code": "https://github.com/MAC-AutoML/SocialOmni",
@@ -805,6 +805,82 @@
       },
       "evaluation": {
         "model": "ming-flash-omni-2.0",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384
+      }
+    },
+    {
+      "id": "modern-gander",
+      "model": "Gander",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 79.95,
+        "when": 36.5,
+        "qgold": 68.81510416666673,
+        "qens": 91.66666666666666,
+        "cov_plus": 1.5625,
+        "qens_joint": 1.4322916666666665
+      },
+      "classification": {
+        "who_macro_f1": 81.63522118538401,
+        "when_macro_f1": 27.92076960186158
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/local-native-av-20261220#gander"
+      },
+      "evaluation": {
+        "model": "Gander-Omni/Gander",
+        "who_items": 2000,
+        "when_items": 200,
+        "how_items": 128,
+        "judge_scores": 384
+      }
+    },
+    {
+      "id": "modern-sage-interaction",
+      "model": "Sage-Interaction",
+      "variant": "Native AV",
+      "status": "published",
+      "metrics": {
+        "who": 80.6,
+        "when": 36,
+        "qgold": 64.84375000000003,
+        "qens": 75,
+        "cov_plus": 0.78125,
+        "qens_joint": 0.5859375
+      },
+      "classification": {
+        "who_macro_f1": 80.51467176971,
+        "when_macro_f1": 27.06552706552706
+      },
+      "judge_panel": "standard",
+      "judges": [
+        "gemini-3.8-flash",
+        "qwen3.8-omni",
+        "gpt-5.6-sol"
+      ],
+      "source": {
+        "label": {
+          "en": "Evaluation summary",
+          "zh": "评测摘要"
+        },
+        "url": "https://github.com/MAC-AutoML/SocialOmni/tree/main/evaluation/results/local-native-av-20261220#sage-interaction"
+      },
+      "evaluation": {
+        "model": "Shanghai_AI_Laboratory/Sage-Interaction",
         "who_items": 2000,
         "when_items": 200,
         "how_items": 128,
