@@ -26,6 +26,8 @@ Gemma 4 received consecutive audio segments of up to 30 seconds in the same turn
 
 ### duplex
 
+DuplexOmni produced 54 nonempty How responses, requiring 162 judge scores. We obtained 160 valid scores. Two highly repetitive responses contained 12,283 and 32,740 characters but only 4 and 7 distinct characters, respectively. For both responses, Gemini 3.8 Flash repeatedly returned text outside the permitted score set (0, 25, 50, 75, 100). We kept the full responses and left QGold, QEns and QEns_joint unreported under the three-judge rule.
+
 [MuyeHuang/DuplexOmni](https://huggingface.co/MuyeHuang/DuplexOmni) · Revision `b8a5ff6395ae51460d0402424fbd3359614a901a`
 
 | Model | Who | When | QGold | QEns | Cov+ | QEns_joint |
