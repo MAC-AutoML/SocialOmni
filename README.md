@@ -4,11 +4,13 @@
 
 # SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models
 
-[Paper (arXiv v3)](https://arxiv.org/abs/2603.16859v3) · [PDF](docs/papers/socialomni-arxiv-v3.pdf) · [Leaderboard](https://mac-automl.github.io/SocialOmni/) · [Dataset](https://huggingface.co/datasets/alexisty/SocialOmni) · [中文](docs/README.zh-CN.md)
+[Paper (AAAI 2027 · arXiv v4)](https://arxiv.org/abs/2603.16859v4) · [Paper results](https://mac-automl.github.io/SocialOmni/#paper-results) · [Leaderboard](https://mac-automl.github.io/SocialOmni/) · [Dataset](https://huggingface.co/datasets/alexisty/SocialOmni) · [中文](docs/README.zh-CN.md)
 
 SocialOmni is an offline diagnostic benchmark for audio-visual social interaction. It evaluates **who** is speaking, **when** a designated participant should enter at an annotated query time, and **how** that participant should continue the dialogue. It does not measure persistent streaming state or wall-clock response latency.
 
 ## Paper and reproducibility
+
+Use v4 for authorship and citation. Table 2 reports the original 11 systems. The [live leaderboard](https://mac-automl.github.io/SocialOmni/#results) also includes separate runs and different judge panels.
 
 This repository includes the September 20, 2026 revision, **arXiv:2603.16859v3**, and its [public reproducibility package](reproducibility/arxiv-v3/README.md). The package is an unchanged copy of the arXiv ancillary files, with the original SHA-256 checksums. It supports offline verification of the recorded results; it is not a complete environment for rerunning all model APIs.
 
@@ -289,10 +291,11 @@ sglang_omni
 If you find SocialOmni useful in your research, please cite:
 
 ```bibtex
-@article{xie2026socialomni,
+@inproceedings{xie2027socialomni,
   title={SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models},
-  author={Xie, Tianyu and Huang, Jinfa and Ma, Yuexiao and Luo, Rongfang and Yang, Yan and Ma, Qingchuan and Chen, Wang and Zeng, Yuhui and Zou, Yixuan and Lu, Zhiqiang and Fang, Ruize and Luo, Jiebo and Ji, Rongrong and Zheng, Xiawu},
-  journal={arXiv preprint arXiv:2603.16859},
-  year={2026}
+  author={Xie, Tianyu and Huang, Jinfa and Ma, Yuexiao and Luo, Rongfang and Yang, Yan and Chen, Wang and Zeng, Yuhui and Zou, Yixuan and Ma, Qingchuan and Lu, Zhiqiang and Fang, Ruize and Luo, Jiebo and Zheng, Xiawu},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  url={https://arxiv.org/abs/2603.16859v4}
 }
 ```

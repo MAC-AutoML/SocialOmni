@@ -2,6 +2,18 @@
 
 const messages = {
   en: {
+    paperResults: "Paper results",
+    liveResults: "Live leaderboard",
+    liveNote: "Runs and judges vary by model. For the original 11 systems, see Table 2.",
+    differences: "Why does VITA-1.5 differ from the paper?",
+    explanation: "On the same 128 opportunities to speak, VITA-1.5 responded 113 times in the paper (88.28%) and 59 times in the separate run listed here (46.09%). The timing decisions differ before judges score the replies. The records do not isolate the cause.",
+    comparisonScore: "The joint score combines coverage with average reply quality. It was 44.08 in the paper and 22.79 in the December 21, 2026 leaderboard.",
+    paperPred: "Original decisions",
+    livePred: "Leaderboard decisions",
+    runConfig: "Run settings",
+    snapshotIntro: "Table 2 of the AAAI 2027 paper, in the original row order. Coverage uses the same 128 response opportunities for all 11 systems. Use this table when citing the paper.",
+    paperTable: "Original results for 11 systems",
+    viewTable: "Table 2 in the PDF",
     skip: "Skip to results", eyebrow: "A benchmark for social interaction", title: "Leaderboard",
     intro: "Evaluating multimodal models in social interaction through audio and video.",
     resources: "Resources", paper: "Paper", code: "Code", dataset: "Dataset", download: "Download results ↓",
@@ -26,6 +38,18 @@ const messages = {
     ]
   },
   zh: {
+    paperResults: "论文结果",
+    liveResults: "实时排行榜",
+    liveNote: "本榜单包含独立运行的评测结果，不同记录使用的评委模型也有差异。原论文中 11 个系统的固定结果见表 2。",
+    differences: "为什么 VITA-1.5 的结果与论文不同？",
+    explanation: "在同样的 128 个应当回应的场景中，VITA-1.5 在论文实验中回应了 113 次（88.28%），在榜单收录的另一次运行中回应了 59 次（46.09%）。两次运行在判断是否开口时已经出现差异，此时评委还没有给回答打分。现有记录无法确定具体原因。",
+    comparisonScore: "联合得分由回应覆盖率与已生成回答的平均质量相乘得到。论文中得分为 44.08，2026 年 12 月 21 日的榜单中为 22.79。",
+    paperPred: "原实验的介入决策",
+    livePred: "榜单的介入决策",
+    runConfig: "运行配置",
+    snapshotIntro: "按 AAAI 2027 论文表 2 的原始顺序列出 11 个系统的结果。回应覆盖率的分母为 128 个应当回应的场景。引用论文时请使用本表。",
+    paperTable: "论文中 11 个系统的原始结果",
+    viewTable: "查看论文表 2",
     skip: "跳转到结果", eyebrow: "面向社会交互的多模态评测", title: "排行榜",
     intro: "通过音频与视频，评测全模态模型在社会交互中的理解与回应能力。",
     resources: "研究资源", paper: "论文", code: "代码", dataset: "数据集", download: "下载结果 ↓",

@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-12-21",
   "links": {
-    "paper": "https://arxiv.org/abs/2603.16859v3",
+    "paper": "https://arxiv.org/abs/2603.16859v4",
     "code": "https://github.com/MAC-AutoML/SocialOmni",
     "dataset": "https://huggingface.co/datasets/alexisty/SocialOmni"
   },

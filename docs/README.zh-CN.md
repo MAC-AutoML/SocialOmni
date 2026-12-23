@@ -1,10 +1,12 @@
 # SocialOmni：面向全模态模型的音视频社会交互评测
 
-[论文（arXiv v3）](https://arxiv.org/abs/2603.16859v3) · [PDF](papers/socialomni-arxiv-v3.pdf) · [中英双语排行榜](https://mac-automl.github.io/SocialOmni/) · [数据集](https://huggingface.co/datasets/alexisty/SocialOmni) · [English](../README.md)
+[论文（AAAI 2027 · arXiv v4）](https://arxiv.org/abs/2603.16859v4) · [论文结果](https://mac-automl.github.io/SocialOmni/#paper-results) · [中英双语排行榜](https://mac-automl.github.io/SocialOmni/) · [数据集](https://huggingface.co/datasets/alexisty/SocialOmni) · [English](../README.md)
 
 SocialOmni 是离线诊断评测，分别衡量模型能否识别**谁在说话**、判断指定参与者在标注时刻**是否应开口**、以及生成**合适的后续话语**。该协议不测量持续流式状态或真实运行延迟。
 
 ## 论文与复现材料
+
+作者和引用信息以 v4 为准。表 2 固定记录 11 个系统的结果。在线榜单还收录了独立评测及其他评委组合的结果，详见[版本说明](https://mac-automl.github.io/SocialOmni/#results)。
 
 仓库收录 **2026 年 9 月 20 日的 arXiv:2603.16859v3**，以及原样保存的[公开复现附件](../reproducibility/arxiv-v3/README.md)。附件保留 arXiv 发布的 SHA-256 文件校验和，可离线核验已有结果；它不是全部模型 API 实验的完整重跑环境。
 
@@ -197,10 +199,11 @@ ming
 如果 SocialOmni 对你的研究有帮助，请引用：
 
 ```bibtex
-@article{xie2026socialomni,
+@inproceedings{xie2027socialomni,
   title={SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models},
-  author={Xie, Tianyu and Huang, Jinfa and Ma, Yuexiao and Luo, Rongfang and Yang, Yan and Ma, Qingchuan and Chen, Wang and Zeng, Yuhui and Zou, Yixuan and Lu, Zhiqiang and Fang, Ruize and Luo, Jiebo and Ji, Rongrong and Zheng, Xiawu},
-  journal={arXiv preprint arXiv:2603.16859},
-  year={2026}
+  author={Xie, Tianyu and Huang, Jinfa and Ma, Yuexiao and Luo, Rongfang and Yang, Yan and Chen, Wang and Zeng, Yuhui and Zou, Yixuan and Ma, Qingchuan and Lu, Zhiqiang and Fang, Ruize and Luo, Jiebo and Zheng, Xiawu},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  url={https://arxiv.org/abs/2603.16859v4}
 }
 ```

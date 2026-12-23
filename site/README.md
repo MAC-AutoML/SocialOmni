@@ -6,7 +6,7 @@ After editing data, examples, translations or styles, run `node site/build.mjs` 
 
 The table groups metrics by task: Who and When accuracy, How response quality (QGold and QEns), and When + How coverage and joint quality (Cov+ and QEns_joint). These labels do not introduce a new aggregate score.
 
-All models appear in one table, initially sorted by QEns_joint. Model names link to supporting results. Each result record includes its source, judge panel and evaluation metadata.
+Live results appear in one table, initially sorted by QEns_joint. Model names link to supporting results. Each result record includes its source, judge panel and evaluation metadata.
 
 ## Results data
 
@@ -35,4 +35,4 @@ Verify both languages, all-model display, metric sorting in both directions, mis
 
 ## Authors and citation
 
-`publication.json` follows the author order, affiliations and corresponding-author designation in arXiv v3. Scholar profiles are linked only after identity checks; entries marked `search` link to a name-and-paper query instead of an unverified profile. Each entry retains its verification source. `citation.bib` is the paper's BibTeX entry, displayed at the end of the page with copy and download controls.
+`publication.json` follows the author order, affiliations and corresponding-author designation in arXiv v4. The paper table in `index.html` preserves Table 2 in v4. Keep it separate from the live rows in `data.json` and preserve the source revision of historical records. Scholar profiles are linked only after identity checks; entries marked `search` link to a name-and-paper query instead of an unverified profile. Each entry retains its verification source. `citation.bib` is the paper's BibTeX entry, displayed at the end of the page with copy and download controls.
